@@ -10,12 +10,9 @@ string ReadNumbers(string Message) {
 }
 void PrintReverse(string Number) {
 	int len = size(Number);
-	int sum = 0;
 	for (int counter = len - 1;counter >= 0;counter--) {
-		char x = Number[counter];
-		sum += x - '0';
+		cout << Number[counter] << endl;
 	}
-	cout << sum << endl;
 }
 
 int main() {
