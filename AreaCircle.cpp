@@ -1,4 +1,5 @@
 
+/**
 #include <iostream>
 #include <string>
 using namespace std;
@@ -21,3 +22,4 @@ void PrintResult(float Area) {
 int main() {
 	PrintResult(CircleArea(ReadRadious()));
 }
+*/

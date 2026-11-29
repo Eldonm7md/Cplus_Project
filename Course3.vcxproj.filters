@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\Level2">
+      <UniqueIdentifier>{160cf348-f102-42c8-8b0e-5db1bffe2065}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Level1-Sol-C++">
+      <UniqueIdentifier>{4b3594c0-7abe-419e-a39c-a47c9ff2337e}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="MultiplicationTable.cpp">
+      <Filter>Source Files\Level2</Filter>
+    </ClCompile>
+    <ClCompile Include="AreaCircle.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Averge3marksToPass.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="CircleAreaByTriangle.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Commission_Percentage.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Day_of_theWeek.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="DrivingLicenseCheck.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="EvenOdd.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Factorial.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Hours_To_Weeks&amp;Days.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="PassMarkCheck.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Monthly_Loan_Installment.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Pay_Remainder.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="PersonsInfobyArray.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Powerof_M.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Piggy_Bank_Calc.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Prime_Number.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Printname.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Print%28A-Z%29.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Simple_Calculater.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Simple_Login.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Seconds_Days_M_S.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Sum_until_99.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="SumOddNo.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="SwapNo.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="Task_Duration_in_Seconds.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="ValdtheAge.cpp">
+      <Filter>Source Files\Level1-Sol-C++</Filter>
+    </ClCompile>
+    <ClCompile Include="PrimeNumber1-N.cpp">
+      <Filter>Source Files\Level2</Filter>
+    </ClCompile>
+    <ClCompile Include="IsPerfectNumber.cpp">
+      <Filter>Source Files\Level2</Filter>
+    </ClCompile>
+    <ClCompile Include="IsPerfectNumber1-N.cpp">
+      <Filter>Source Files\Level2</Filter>
+    </ClCompile>
+    <ClCompile Include="PrintReversedNo.cpp">
+      <Filter>Source Files\Level2</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
